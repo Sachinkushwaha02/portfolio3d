@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Sachin kumar</title>
+  <meta name="description" content="Interactive 3D portfolio with an AI travel-partner bot.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%A4%96%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three.module.js",
+        "three/addons/": "./vendor/addons/"
+      }
+    }
+  </script>
+</head>
+<body data-state="loading">
+  <canvas id="scene"></canvas>
+
+  <div id="loader"><div class="loader-box"><div class="spinner"></div><p>Packing bags for the journey…</p></div></div>
+
+  <header id="top">
+    <div class="brand">Sachin<span>.dev</span></div>
+    <nav id="navlinks" aria-label="Pages"></nav>
+    <div class="progress" id="progress"></div>
+  </header>
+
+  <div id="bubble" class="hidden" role="status"><b id="bubbleName">Pico</b><span id="bubbleText"></span></div>
+
+  <aside id="panel" class="hidden"></aside>
+
+  <div id="touchControls" aria-label="Movement controls">
+    <button type="button" class="tbtn" data-dir="left" aria-label="Walk left">◀</button>
+    <div class="tcol">
+      <button type="button" class="tbtn" data-dir="up" aria-label="Climb up">▲</button>
+      <button type="button" class="tbtn" data-dir="down" aria-label="Climb down">▼</button>
+    </div>
+    <button type="button" class="tbtn" data-dir="right" aria-label="Walk right">▶</button>
+  </div>
+
+  <button id="skip" class="hidden" title="Fast-forward the walk (or hold Space)">⏩ Speed up</button>
+  <div id="hint">WASD / Arrow keys to walk &amp; climb ladders · Top menu auto-walks · Hold Space to speed up</div>
+
+  <button id="chatToggle" aria-expanded="false">💬 Ask Pico</button>
+  <section id="chat" class="hidden" aria-label="Chat with Pico">
+    <div class="chat-head"><span>Pico · AI guide</span><button id="chatClose" aria-label="Close">✕</button></div>
+    <div id="msgs"></div>
+    <form id="chatForm" autocomplete="off">
+      <input id="chatInput" placeholder="Ask about Sachin's work…" maxlength="400">
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
