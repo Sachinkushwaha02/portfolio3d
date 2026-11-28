@@ -28,7 +28,7 @@ export const pages = [
         <button class="btn primary" data-go="about">Start the trail →</button>
         <button class="btn" data-go="projects">Jump to projects</button>
       </div>
-      <p class="muted small">Tip: walk with WASD / Arrow keys (↑ ↓ at a ladder to climb), or pick a stop on the top menu to auto-walk.</p>`,
+</p>`,
   },
   {
     id: 'about',
@@ -43,7 +43,7 @@ export const pages = [
         <li><b>Studying</b> B.Tech CSE, Parul University</li>
         <li><b>From</b> Bihar, India</li>
         <li><b>Style</b> Product thinking + hands-on debugging</li>
-        <li><b>Currently</b> Learning 3D on the web (this site!)</li>
+        <li><b>Currently</b> Learning c and web desine </li>
       </ul>`,
   },
   {
@@ -55,12 +55,11 @@ export const pages = [
       <p class="eyebrow">Skills</p>
       <h2>What's in the backpack</h2>
       <div class="chips">
-        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React</span>
-        <span>Node.js</span><span>Python</span><span>Git &amp; GitHub</span>
-        <span class="soft">Three.js (learning)</span><span class="soft">AI / LLM APIs (learning)</span>
+        <span>HTML</span><span>CSS</span>
+        <span class="soft">node.js (learning)</span><span class="soft">C (learning)</span><span class="soft">AI / LLM APIs (learning)</span>
         <span>Product thinking</span><span>Debugging</span>
       </div>
-      <p class="muted">Edit this list in <code>public/js/content.js</code>.</p>`,
+    </p>`,
   },
   {
     id: 'projects',
@@ -75,7 +74,7 @@ export const pages = [
           <h3>Rankupix</h3>
           <p>An educational platform for Bihar Board Class 10–12 students — notes, practice and exam prep in one place.</p>
           <div class="tags"><span>Education</span><span>Web</span></div>
-        </article>
+                  </article>
         <article class="card dim">
           <h3>Next project</h3>
           <p>Coming soon. Add your own in <code>content.js</code>.</p>
@@ -83,6 +82,11 @@ export const pages = [
         <article class="card dim">
           <h3>This 3D portfolio</h3>
           <p>Three.js world with an AI travel-partner bot. You're standing in it.</p>
+          <div class="tags"><span>Three.js</span><span>AI</span></div>
+        </article>
+        <article class="card dim">
+          <h3>chat-anonymous</h3>
+          <p>Anonymous Chat Online is a free, browser-based private chat platform designed for people who value their privacy. Unlike traditional messaging apps, we require no account creation, no email verification, and no personal information. Just pick a name, create a room, and start chatting.</p>
           <div class="tags"><span>Three.js</span><span>AI</span></div>
         </article>
       </div>`,
